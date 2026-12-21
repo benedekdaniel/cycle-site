@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -10,9 +10,9 @@
 <main>
 <p class="eyebrow">Cycle</p>
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: 25 November 2026</p>
+<p class="muted">Last updated: 21 December 2026</p>
 
-<p>Cycle is a macro tracker. This policy explains what data the app uses, where it goes, and the choices you have. The short version: your diary stays on your phone, there are no ads and no tracking, and we never sell your data.</p>
+<p>Cycle is a macro tracker. This policy explains what data the app uses, where it goes, and the choices you have. The short version: your diary stays on your phone, there are no ads and no tracking, nothing goes to an AI service unless you allow it, and we never sell your data.</p>
 
 <p>Cycle is provided by Daniel Benedek ("we", "us"), the data controller. Contact: <a href="mailto:benedekdanielwork@gmail.com">benedekdanielwork@gmail.com</a>.</p>
 
@@ -32,26 +32,32 @@
 <p>Health data is read and displayed on your phone only. It is not sent to us, to Volt, or to any third party. It is not used for advertising or marketing. You can turn access off at any time in the Health app under Sharing → Apps → Cycle.</p>
 
 <h2>Camera and photos</h2>
-<p>The camera is used to scan barcodes and to photograph meals. Barcode scanning happens on your phone. A photo only leaves your phone when you choose to send it to Volt (see below). Cycle accesses only the photos you pick.</p>
+<p>The camera is used to scan barcodes, to photograph meals and to photograph nutrition labels. Barcode scanning happens on your phone. A photo only leaves your phone when you choose to send it to Volt or to have a nutrition label read (see below). Cycle accesses only the photos you pick.</p>
 
-<h2>Volt, the AI coach</h2>
+<h2>AI features: Volt and label reading</h2>
+<p>Volt, the in-app coach, and nutrition label reading are powered by Claude, an AI model made by Anthropic. <strong>Nothing is sent to Anthropic until you allow it.</strong> The first time you use either feature, the app asks for your permission and shows what will be shared. If you decline, nothing is sent. You can withdraw permission at any time in the app under More → Privacy → AI features.</p>
 <p>When you send Volt a message, the app sends the following to our server, which forwards it to Anthropic's Claude API to generate a reply:</p>
 <ul>
   <li>Your message and any photos you attached</li>
   <li>The earlier messages in that conversation</li>
-  <li>A snapshot of your nutrition data, so Volt can give personal answers: your profile (sex, age, height, weight, activity level, goal), today's targets and logged food, recent history, weight trend and your most-logged foods</li>
+  <li>A snapshot of your nutrition data, so Volt can give personal answers: your profile (sex, age, height, weight, activity level, goal), today's targets and logged food, recent history, weight trend and the foods in your food library</li>
 </ul>
+<p>When you photograph a nutrition label, only the photo is sent, through our server, to Anthropic, which reads the nutrition values from it. You check and confirm every value before it is saved.</p>
 <p>We do not store your messages or photos on our server. Anthropic processes them to produce the reply and does not use them to train its models. Volt's answers are general nutrition guidance, not medical advice.</p>
 
 <h2>Food search</h2>
-<p>When you search for a food or scan a barcode, the search term or barcode is sent to <a href="https://world.openfoodfacts.org">Open Food Facts</a>, an open food database, to look up nutrition information. Nothing that identifies you is sent with it.</p>
+<p>When you search for a food or scan a barcode, the search term or barcode is sent to <a href="https://world.openfoodfacts.org">Open Food Facts</a>, an open food database, to look up nutrition information. Nothing that identifies you is sent with it. The barcode is also looked up in Cycle's shared food database (below).</p>
+
+<h2>Shared food database</h2>
+<p>When you save a food that has a barcode, its name, brand, nutrition values per 100 g or ml and portion size are added to a shared database on our server, so other Cycle users who scan the same product can find it. The entry is stored with your anonymous ID (see below) so you can correct your own entries and so one person's entry cannot overwrite another's. Other users see only the food, never who added it. Nothing else from your diary is shared.</p>
 
 <h2>Account and subscription</h2>
-<p>Cycle has no sign-up. To use Volt and to link your subscription, the app creates an anonymous ID on our server (hosted by Supabase). It is not linked to your name, email or Apple ID. On the server we keep only:</p>
+<p>Cycle has no sign-up. To use Volt, label reading and the shared food database, and to link your subscription, the app creates an anonymous ID on our server (hosted by Supabase). It is not linked to your name, email or Apple ID. On the server we keep only:</p>
 <ul>
   <li>The anonymous ID</li>
   <li>Your subscription status: active or not, plan and expiry date</li>
-  <li>How many Volt messages you have sent each day, to enforce the daily limit</li>
+  <li>How many Volt messages you have sent and how many labels you have had read each day, to enforce the daily limits</li>
+  <li>The foods you added to the shared food database</li>
 </ul>
 <p>Purchases are handled by Apple. We never see your payment details. RevenueCat processes your purchase status for us, using the same anonymous ID, so the app knows you have Cycle Pro.</p>
 
@@ -68,8 +74,8 @@
 <h2>Service providers</h2>
 <p>We use these providers only to run the features above. Some are based outside the European Economic Area, including in the United States; transfers are covered by the providers' standard contractual clauses.</p>
 <ul>
-  <li><strong>Supabase</strong>: server and anonymous ID</li>
-  <li><strong>Anthropic</strong>: generates Volt's replies</li>
+  <li><strong>Supabase</strong>: server, anonymous ID and shared food database</li>
+  <li><strong>Anthropic</strong>: generates Volt's replies and reads nutrition labels, only with your permission</li>
   <li><strong>RevenueCat</strong>: subscription status</li>
   <li><strong>Apple</strong>: purchases and app distribution</li>
   <li><strong>Open Food Facts</strong>: food database</li>
@@ -77,7 +83,7 @@
 </ul>
 
 <h2>Legal basis</h2>
-<p>We process data to provide the app you asked for (performance of a contract). Health data is read only with your explicit permission, which you can withdraw at any time in the Health app.</p>
+<p>We process data to provide the app you asked for (performance of a contract). Data is sent to Anthropic only with your consent, which you can withdraw at any time in More → Privacy → AI features. Health data is read only with your explicit permission, which you can withdraw at any time in the Health app.</p>
 
 <h2>Keeping and deleting data</h2>
 <p>Data on your phone is deleted when you delete the app. Server data is kept while you use Cycle. To have it deleted, email us; we will remove it within 30 days. Deleting your data does not cancel a subscription; cancel in your iPhone's Settings → Apple ID → Subscriptions.</p>
